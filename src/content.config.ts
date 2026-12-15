@@ -15,6 +15,9 @@ const writing = defineCollection({
     featured: z.boolean().default(false),
     language: z.enum(['en', 'ko']).default('en'),
     translationKey: z.string().optional(),
+    ssrnUrl: z.string().optional(),
+    doi: z.string().optional(),
+    pdfUrl: z.string().optional(),
   }),
 });
 

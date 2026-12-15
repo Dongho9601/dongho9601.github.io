@@ -31,6 +31,9 @@ const { Content, headings } = await render(post);
   pubDate={post.data.pubDate}
   tags={post.data.tags}
   externalUrl={post.data.externalUrl}
+  ssrnUrl={post.data.ssrnUrl}
+  doi={post.data.doi}
+  pdfUrl={post.data.pdfUrl}
   backHref="/writing"
   backLabel={post.data.language === 'ko' ? '모든 글' : 'All writing'}
   headings={headings}

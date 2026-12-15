@@ -1019,6 +1019,19 @@ pre {
   margin-bottom: 0;
 }
 
+.prose .math-display {
+  text-align: center;
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  letter-spacing: 0.02em;
+  margin: 1.75rem 0;
+  padding: 0.85rem 1rem;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  color: var(--text-main);
+}
+
 .prose img {
   max-width: 100%;
   height: auto;
